@@ -1,0 +1,17 @@
+﻿MagasinID,NomMagasin,Ville,Region,TypeMagasin,DateOuverture
+M01,Magasin Casablanca Centre,Casablanca,Casablanca-Settat,Centre,2020-05-02
+M02,Magasin Casablanca Mall,Casablanca,Casablanca-Settat,Mall,2021-05-26
+M03,Magasin Rabat Centre,Rabat,Rabat-Salé-Kénitra,Centre,2021-05-05
+M04,Magasin Rabat Mall,Rabat,Rabat-Salé-Kénitra,Mall,2022-06-08
+M05,Magasin Kénitra Centre,Kénitra,Rabat-Salé-Kénitra,Centre,2021-06-20
+M06,Magasin Kénitra Mall,Kénitra,Rabat-Salé-Kénitra,Mall,2019-04-08
+M07,Magasin Marrakech Centre,Marrakech,Marrakech-Safi,Centre,2022-05-08
+M08,Magasin Marrakech Mall,Marrakech,Marrakech-Safi,Mall,2020-12-06
+M09,Magasin Fès Centre,Fès,Fès-Meknès,Centre,2020-02-19
+M10,Magasin Fès Mall,Fès,Fès-Meknès,Mall,2020-07-11
+M11,Magasin Tanger Centre,Tanger,Tanger-Tétouan-Al Hoceïma,Centre,2020-06-25
+M12,Magasin Tanger Mall,Tanger,Tanger-Tétouan-Al Hoceïma,Mall,2019-09-01
+M13,Magasin Agadir Centre,Agadir,Souss-Massa,Centre,2022-10-28
+M14,Magasin Agadir Mall,Agadir,Souss-Massa,Mall,2021-04-20
+M15,Magasin Oujda Centre,Oujda,Oriental,Centre,2020-05-28
+M16,Magasin Oujda Mall,Oujda,Oriental,Mall,2019-09-18

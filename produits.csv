@@ -1,0 +1,41 @@
+﻿ProduitID,NomProduit,Categorie,Gamme,CoutUnitaire,PrixUnitaire
+P001,Ordinateur portable Standard,Informatique,Standard,5136,6500
+P002,Ordinateur portable Premium,Informatique,Premium,6716,9100
+P003,Écran 24 pouces Standard,Informatique,Standard,894,1400
+P004,Écran 24 pouces Premium,Informatique,Premium,1466,1960
+P005,Clavier Standard,Informatique,Standard,164,250
+P006,Clavier Premium,Informatique,Premium,251,350
+P007,Souris Standard,Informatique,Standard,113,150
+P008,Souris Premium,Informatique,Premium,151,210
+P009,Imprimante Standard,Informatique,Standard,1433,1800
+P010,Imprimante Premium,Informatique,Premium,1932,2520
+P011,Smartphone Standard,Téléphonie,Standard,2110,3200
+P012,Smartphone Premium,Téléphonie,Premium,3011,4480
+P013,Écouteurs Standard,Téléphonie,Standard,264,400
+P014,Écouteurs Premium,Téléphonie,Premium,415,560
+P015,Chargeur Standard,Téléphonie,Standard,75,120
+P016,Chargeur Premium,Téléphonie,Premium,104,170
+P017,Montre connectée Standard,Téléphonie,Standard,550,900
+P018,Montre connectée Premium,Téléphonie,Premium,830,1260
+P019,Batterie externe Standard,Téléphonie,Standard,197,250
+P020,Batterie externe Premium,Téléphonie,Premium,255,350
+P021,Réfrigérateur Standard,Électroménager,Standard,3603,4800
+P022,Réfrigérateur Premium,Électroménager,Premium,4170,6720
+P023,Lave-linge Standard,Électroménager,Standard,2350,3900
+P024,Lave-linge Premium,Électroménager,Premium,3586,5460
+P025,Micro-ondes Standard,Électroménager,Standard,626,900
+P026,Micro-ondes Premium,Électroménager,Premium,842,1260
+P027,Aspirateur Standard,Électroménager,Standard,872,1100
+P028,Aspirateur Premium,Électroménager,Premium,1002,1540
+P029,Cafetière Standard,Électroménager,Standard,348,450
+P030,Cafetière Premium,Électroménager,Premium,392,630
+P031,Bureau Standard,Mobilier,Standard,920,1500
+P032,Bureau Premium,Mobilier,Premium,1467,2100
+P033,Chaise de bureau Standard,Mobilier,Standard,572,800
+P034,Chaise de bureau Premium,Mobilier,Premium,826,1120
+P035,Étagère Standard,Mobilier,Standard,315,500
+P036,Étagère Premium,Mobilier,Premium,534,700
+P037,Lampe Standard,Mobilier,Standard,158,200
+P038,Lampe Premium,Mobilier,Premium,173,280
+P039,Armoire Standard,Mobilier,Standard,1429,2200
+P040,Armoire Premium,Mobilier,Premium,2192,3080

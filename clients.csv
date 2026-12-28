@@ -1,0 +1,101 @@
+﻿ClientID,Prenom,Nom,Email,Telephone,Sexe,DateNaissance,Ville,Region,Segment,DateInscription
+C001,Youssef,Saidi,youssef.saidi1@example.com,+212 642868828,M,1975-01-06,Fès,Fès-Meknès,Particulier,2023-04-15
+C002,Said,Chraibi,said.chraibi2@example.com,+212 613999315,M,1969-03-16,Casablanca,Casablanca-Settat,Particulier,2023-08-27
+C003,Anas,Tazi,anas.tazi3@example.com,+212 639587039,M,1985-02-24,Agadir,Souss-Massa,Professionnel,2023-10-12
+C004,Omar,Saidi,omar.saidi4@example.com,+212 655667651,M,1977-06-19,Agadir,Souss-Massa,Particulier,2023-08-09
+C005,Salma,Bennani,salma.bennani5@example.com,+212 622981052,F,1981-02-07,Agadir,Souss-Massa,Particulier,2024-09-10
+C006,Fatima,Saidi,fatima.saidi6@example.com,+212 681971316,F,1970-08-08,Oujda,Oriental,Particulier,2023-03-22
+C007,Aya,Idrissi,aya.idrissi7@example.com,+212 619335534,F,1967-01-21,Marrakech,Marrakech-Safi,Professionnel,2023-08-22
+C008,Salma,Tazi,salma.tazi8@example.com,+212 661019678,F,1977-06-21,Rabat,Rabat-Salé-Kénitra,Particulier,2024-10-12
+C009,Khadija,Idrissi,khadija.idrissi9@example.com,+212 638119557,F,1995-01-24,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2024-12-19
+C010,Said,Ouazzani,said.ouazzani10@example.com,+212 681691040,M,1997-09-16,Kénitra,Rabat-Salé-Kénitra,Particulier,2023-06-17
+C011,Hajar,Berrada,hajar.berrada11@example.com,+212 653524491,F,2002-10-23,Marrakech,Marrakech-Safi,Particulier,2023-08-23
+C012,Amine,Chraibi,amine.chraibi12@example.com,+212 618883684,M,1974-06-19,Fès,Fès-Meknès,Professionnel,2023-11-19
+C013,Yassine,Chraibi,yassine.chraibi13@example.com,+212 629175900,M,1976-11-18,Oujda,Oriental,Particulier,2023-09-10
+C014,Aya,Chraibi,aya.chraibi14@example.com,+212 658586340,F,1974-11-03,Agadir,Souss-Massa,Particulier,2024-06-05
+C015,Salma,Alaoui,salma.alaoui15@example.com,+212 630514014,F,1993-02-23,Rabat,Rabat-Salé-Kénitra,Particulier,2024-11-27
+C016,Aya,Bennani,aya.bennani16@example.com,+212 661220073,F,1991-09-25,Agadir,Souss-Massa,Particulier,2024-06-25
+C017,Zineb,Alaoui,zineb.alaoui17@example.com,+212 682070937,F,1998-09-07,Rabat,Rabat-Salé-Kénitra,Particulier,2024-10-18
+C018,Salma,Berrada,salma.berrada18@example.com,+212 631227574,F,1985-05-09,Agadir,Souss-Massa,Particulier,2023-09-27
+C019,Anas,Bennani,anas.bennani19@example.com,+212 695758349,M,1987-10-10,Fès,Fès-Meknès,Professionnel,2023-07-23
+C020,Amine,El Amrani,amine.elamrani20@example.com,+212 690388981,M,1979-07-17,Casablanca,Casablanca-Settat,Particulier,2023-01-20
+C021,Amine,Berrada,amine.berrada21@example.com,+212 617774584,M,1975-10-22,Marrakech,Marrakech-Safi,Professionnel,2023-03-22
+C022,Yassine,Bennani,yassine.bennani22@example.com,+212 627232410,M,1994-08-06,Kénitra,Rabat-Salé-Kénitra,Particulier,2024-07-16
+C023,Hamza,Lahlou,hamza.lahlou23@example.com,+212 638427073,M,1989-03-11,Agadir,Souss-Massa,Professionnel,2024-12-07
+C024,Hamza,Chraibi,hamza.chraibi24@example.com,+212 668800797,M,1988-03-20,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-05-04
+C025,Karim,Bennani,karim.bennani25@example.com,+212 612823170,M,1991-05-23,Tanger,Tanger-Tétouan-Al Hoceïma,Professionnel,2023-08-24
+C026,Youssef,Bennani,youssef.bennani26@example.com,+212 640728046,M,1968-01-10,Casablanca,Casablanca-Settat,Particulier,2023-12-05
+C027,Anas,Tazi,anas.tazi27@example.com,+212 699788677,M,1986-10-11,Fès,Fès-Meknès,Particulier,2024-07-06
+C028,Said,Naciri,said.naciri28@example.com,+212 642614537,M,2000-03-13,Oujda,Oriental,Particulier,2024-02-21
+C029,Mehdi,Bennani,mehdi.bennani29@example.com,+212 657553014,M,1984-01-01,Agadir,Souss-Massa,Particulier,2024-04-23
+C030,Mehdi,Alaoui,mehdi.alaoui30@example.com,+212 655540424,M,2000-11-29,Agadir,Souss-Massa,Particulier,2023-09-12
+C031,Karim,Lahlou,karim.lahlou31@example.com,+212 628814949,M,1983-12-05,Oujda,Oriental,Particulier,2023-10-13
+C032,Imane,Bennani,imane.bennani32@example.com,+212 683863413,F,1969-05-24,Oujda,Oriental,Particulier,2024-10-29
+C033,Mehdi,Tazi,mehdi.tazi33@example.com,+212 664547971,M,1986-10-14,Kénitra,Rabat-Salé-Kénitra,Particulier,2023-08-07
+C034,Fatima,El Amrani,fatima.elamrani34@example.com,+212 610289289,F,1982-07-07,Agadir,Souss-Massa,Particulier,2024-04-10
+C035,Hajar,Saidi,hajar.saidi35@example.com,+212 630776478,F,1973-07-09,Oujda,Oriental,Particulier,2023-08-11
+C036,Said,Saidi,said.saidi36@example.com,+212 652091325,M,1967-07-26,Casablanca,Casablanca-Settat,Particulier,2024-08-21
+C037,Zineb,Lahlou,zineb.lahlou37@example.com,+212 617634247,F,1987-10-13,Kénitra,Rabat-Salé-Kénitra,Particulier,2023-07-10
+C038,Said,Bennani,said.bennani38@example.com,+212 664193837,M,1970-05-19,Marrakech,Marrakech-Safi,Professionnel,2023-09-10
+C039,Said,Bennani,said.bennani39@example.com,+212 698231132,M,1991-03-08,Agadir,Souss-Massa,Professionnel,2024-06-19
+C040,Sara,Tazi,sara.tazi40@example.com,+212 642035886,F,1976-11-30,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-05-15
+C041,Meryem,Idrissi,meryem.idrissi41@example.com,+212 611250299,F,1985-07-23,Rabat,Rabat-Salé-Kénitra,Professionnel,2024-07-30
+C042,Mehdi,Lahlou,mehdi.lahlou42@example.com,+212 677898694,M,1976-11-24,Marrakech,Marrakech-Safi,Particulier,2023-12-24
+C043,Karim,Idrissi,karim.idrissi43@example.com,+212 631172421,M,1984-08-28,Fès,Fès-Meknès,Professionnel,2024-12-21
+C044,Aya,Ouazzani,aya.ouazzani44@example.com,+212 699639081,F,2001-08-27,Casablanca,Casablanca-Settat,Professionnel,2023-11-03
+C045,Omar,Berrada,omar.berrada45@example.com,+212 624366125,M,1998-04-21,Rabat,Rabat-Salé-Kénitra,Professionnel,2023-06-09
+C046,Sara,Naciri,sara.naciri46@example.com,+212 656020613,F,1974-02-18,Marrakech,Marrakech-Safi,Professionnel,2024-10-11
+C047,Zineb,Fassi,zineb.fassi47@example.com,+212 616818112,F,1969-02-21,Fès,Fès-Meknès,Professionnel,2024-03-09
+C048,Fatima,Alaoui,fatima.alaoui48@example.com,+212 627558317,F,1993-07-31,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-06-15
+C049,Zineb,Saidi,zineb.saidi49@example.com,+212 685283645,F,1965-06-08,Agadir,Souss-Massa,Particulier,2023-03-19
+C050,Anas,Alaoui,anas.alaoui50@example.com,+212 688183110,M,1989-10-14,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2024-03-16
+C051,Youssef,Berrada,youssef.berrada51@example.com,+212 615354599,M,1981-01-19,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2024-11-29
+C052,Mehdi,Idrissi,mehdi.idrissi52@example.com,+212 693303777,M,1998-08-15,Agadir,Souss-Massa,Particulier,2023-08-31
+C053,Omar,Chraibi,omar.chraibi53@example.com,+212 634073380,M,1998-01-15,Casablanca,Casablanca-Settat,Particulier,2024-02-26
+C054,Hamza,El Amrani,hamza.elamrani54@example.com,+212 661343880,M,2004-02-15,Rabat,Rabat-Salé-Kénitra,Particulier,2024-04-26
+C055,Karim,Fassi,karim.fassi55@example.com,+212 650962024,M,2001-10-22,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-08-17
+C056,Karim,Chraibi,karim.chraibi56@example.com,+212 647393469,M,2003-10-10,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-10-13
+C057,Zineb,Chraibi,zineb.chraibi57@example.com,+212 613704481,F,1970-03-05,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-07-02
+C058,Fatima,Bennani,fatima.bennani58@example.com,+212 656397338,F,1997-09-06,Agadir,Souss-Massa,Particulier,2024-03-22
+C059,Rachid,Naciri,rachid.naciri59@example.com,+212 644188276,M,1966-12-29,Marrakech,Marrakech-Safi,Professionnel,2024-03-22
+C060,Anas,Lahlou,anas.lahlou60@example.com,+212 658884978,M,1984-05-07,Marrakech,Marrakech-Safi,Particulier,2024-11-11
+C061,Aya,Idrissi,aya.idrissi61@example.com,+212 650308572,F,1987-10-01,Rabat,Rabat-Salé-Kénitra,Particulier,2024-11-13
+C062,Nadia,Chraibi,nadia.chraibi62@example.com,+212 684411983,F,1970-09-17,Fès,Fès-Meknès,Particulier,2024-03-06
+C063,Khadija,Naciri,khadija.naciri63@example.com,+212 664502486,F,1989-07-31,Fès,Fès-Meknès,Particulier,2023-11-08
+C064,Imane,Chraibi,imane.chraibi64@example.com,+212 672409658,F,1984-10-26,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2024-11-22
+C065,Anas,Fassi,anas.fassi65@example.com,+212 698429450,M,1968-10-21,Kénitra,Rabat-Salé-Kénitra,Particulier,2024-06-11
+C066,Salma,Tazi,salma.tazi66@example.com,+212 640150759,F,2001-03-07,Fès,Fès-Meknès,Particulier,2023-05-31
+C067,Youssef,Tazi,youssef.tazi67@example.com,+212 692043803,M,2003-02-13,Oujda,Oriental,Particulier,2024-04-11
+C068,Aya,Tazi,aya.tazi68@example.com,+212 676354180,F,1982-12-05,Agadir,Souss-Massa,Particulier,2023-06-01
+C069,Mehdi,Chraibi,mehdi.chraibi69@example.com,+212 633607110,M,2001-01-26,Marrakech,Marrakech-Safi,Professionnel,2024-06-14
+C070,Fatima,Lahlou,fatima.lahlou70@example.com,+212 626288475,F,1985-06-23,Marrakech,Marrakech-Safi,Particulier,2024-04-20
+C071,Meryem,Naciri,meryem.naciri71@example.com,+212 683534128,F,1985-01-01,Agadir,Souss-Massa,Particulier,2024-05-01
+C072,Sara,Tazi,sara.tazi72@example.com,+212 679967676,F,1986-09-27,Fès,Fès-Meknès,Professionnel,2023-09-02
+C073,Meryem,Bennani,meryem.bennani73@example.com,+212 641473195,F,1977-03-10,Fès,Fès-Meknès,Particulier,2023-11-24
+C074,Omar,El Amrani,omar.elamrani74@example.com,+212 661410126,M,1996-02-17,Marrakech,Marrakech-Safi,Particulier,2024-12-24
+C075,Mehdi,Chraibi,mehdi.chraibi75@example.com,+212 654410148,M,1989-05-05,Agadir,Souss-Massa,Particulier,2024-03-01
+C076,Karim,Chraibi,karim.chraibi76@example.com,+212 688393811,M,1996-03-14,Agadir,Souss-Massa,Particulier,2024-08-12
+C077,Meryem,Alaoui,meryem.alaoui77@example.com,+212 650079111,F,1998-10-19,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2024-03-05
+C078,Yassine,Tazi,yassine.tazi78@example.com,+212 668496914,M,1986-10-14,Fès,Fès-Meknès,Particulier,2024-02-03
+C079,Hajar,Saidi,hajar.saidi79@example.com,+212 672732043,F,1970-09-23,Kénitra,Rabat-Salé-Kénitra,Professionnel,2024-06-30
+C080,Rachid,Naciri,rachid.naciri80@example.com,+212 621267237,M,1993-10-31,Casablanca,Casablanca-Settat,Particulier,2023-05-19
+C081,Khadija,Alaoui,khadija.alaoui81@example.com,+212 660882459,F,1979-09-08,Fès,Fès-Meknès,Particulier,2024-04-10
+C082,Nadia,Chraibi,nadia.chraibi82@example.com,+212 666581473,F,1976-04-26,Fès,Fès-Meknès,Particulier,2024-04-26
+C083,Anas,Alaoui,anas.alaoui83@example.com,+212 640094589,M,1994-03-01,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2024-10-29
+C084,Youssef,Tazi,youssef.tazi84@example.com,+212 612735359,M,1992-11-14,Marrakech,Marrakech-Safi,Particulier,2023-09-02
+C085,Yassine,Ouazzani,yassine.ouazzani85@example.com,+212 685694715,M,1974-10-12,Rabat,Rabat-Salé-Kénitra,Particulier,2024-12-17
+C086,Nadia,El Amrani,nadia.elamrani86@example.com,+212 631980274,F,1978-12-15,Rabat,Rabat-Salé-Kénitra,Particulier,2024-08-15
+C087,Hamza,Naciri,hamza.naciri87@example.com,+212 663238057,M,1997-01-27,Agadir,Souss-Massa,Particulier,2023-03-19
+C088,Mehdi,Saidi,mehdi.saidi88@example.com,+212 690585882,M,2001-02-18,Fès,Fès-Meknès,Particulier,2024-08-02
+C089,Amine,Lahlou,amine.lahlou89@example.com,+212 698787891,M,1981-08-16,Agadir,Souss-Massa,Particulier,2024-06-02
+C090,Fatima,Chraibi,fatima.chraibi90@example.com,+212 624165187,F,1984-06-12,Oujda,Oriental,Particulier,2024-10-12
+C091,Khadija,Chraibi,khadija.chraibi91@example.com,+212 680027662,F,1994-03-07,Kénitra,Rabat-Salé-Kénitra,Particulier,2024-09-22
+C092,Meryem,Chraibi,meryem.chraibi92@example.com,+212 653258988,F,2003-03-17,Fès,Fès-Meknès,Particulier,2023-03-30
+C093,Meryem,Tazi,meryem.tazi93@example.com,+212 686483924,F,1992-05-18,Oujda,Oriental,Professionnel,2024-01-24
+C094,Fatima,Fassi,fatima.fassi94@example.com,+212 634406132,F,1986-11-15,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-12-30
+C095,Nadia,Berrada,nadia.berrada95@example.com,+212 684597009,F,1965-06-16,Fès,Fès-Meknès,Professionnel,2023-07-15
+C096,Karim,Saidi,karim.saidi96@example.com,+212 675575808,M,1989-11-27,Agadir,Souss-Massa,Particulier,2024-12-08
+C097,Meryem,Fassi,meryem.fassi97@example.com,+212 622489409,F,1978-03-14,Casablanca,Casablanca-Settat,Particulier,2024-02-19
+C098,Hamza,Ouazzani,hamza.ouazzani98@example.com,+212 673519947,M,1989-10-30,Tanger,Tanger-Tétouan-Al Hoceïma,Professionnel,2023-12-19
+C099,Zineb,Idrissi,zineb.idrissi99@example.com,+212 670900658,F,1977-02-25,Tanger,Tanger-Tétouan-Al Hoceïma,Particulier,2023-09-15
+C100,Mehdi,Saidi,mehdi.saidi100@example.com,+212 652352128,M,1970-05-13,Marrakech,Marrakech-Safi,Professionnel,2024-07-02
